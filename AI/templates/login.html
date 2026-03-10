@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>AI Electrical DB Login</title>
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="auth-card">
+        <h2>⚡ AI Electrical DB System ⚡</h2>
+
+        <form method="POST">
+            <input name="username" placeholder="Username" required>
+            <input name="password" type="password" placeholder="Password" required>
+            <button>⚡ Login</button>
+        </form>
+
+        <p style="color:red;">{{ error }}</p>
+
+        <p>New User? <a href="/signup">Create Account</a></p>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>History</title>
+</head>
+<body>
+
+<div class="history-container">
+
+<h2>⚡ Your Calculation History ⚡</h2>
+
+<table class="history-table">
+<tr>
+<th>Floors</th>
+<th>Total Rooms</th>
+<th>Total Load (W)</th>
+<th>Result</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{ row[0] }}</td>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+<td>{{ row[3] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

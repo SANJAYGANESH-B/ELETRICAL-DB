@@ -1,0 +1,346 @@
+/* -------------------------
+   GLOBAL
+-------------------------- */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f2027;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* -------------------------
+   LOGIN / SIGNUP PAGE
+-------------------------- */
+
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 0 25px #00f2ff;
+    text-align: center;
+}
+
+.auth-card h2 {
+    margin-bottom: 20px;
+    color: #00f2ff;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #00f2ff;
+    color: black;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #00c6ff;
+    box-shadow: 0 0 15px #00f2ff;
+}
+
+.auth-card a {
+    color: #00f2ff;
+    text-decoration: none;
+}
+
+/* -------------------------
+   DASHBOARD
+-------------------------- */
+
+.navbar {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    color: #00f2ff;
+}
+
+.nav-links a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #00f2ff;
+}
+
+.dashboard-content {
+    padding: 40px;
+}
+
+.section-card {
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px #00f2ff;
+}
+
+/* -------------------------
+   BUTTON
+-------------------------- */
+
+.primary-btn {
+    background: #00f2ff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    box-shadow: 0 0 15px #00f2ff;
+}
+
+/* -------------------------
+   CALCULATE PAGE
+-------------------------- */
+
+.form-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+}
+
+/* TOP CONTROLS */
+
+.top-controls{
+display:flex;
+gap:20px;
+justify-content:center;
+align-items:center;
+margin:30px 0;
+flex-wrap:wrap;
+}
+
+.top-controls input{
+padding:12px;
+border-radius:8px;
+border:none;
+width:180px;
+}
+
+.top-controls select{
+padding:12px;
+border-radius:8px;
+border:none;
+}
+
+#createBtn{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#00f2ff;
+font-weight:bold;
+cursor:pointer;
+}
+
+#createBtn:hover{
+box-shadow:0 0 15px #00f2ff;
+}
+
+/* FLOOR INPUTS */
+
+#floorInputs{
+margin-top:30px;
+display:flex;
+flex-direction:column;
+gap:25px;
+}
+
+.floor-box{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,255,255,0.3);
+}
+
+.floor-box h3{
+color:#00f2ff;
+margin-bottom:20px;
+}
+
+/* GRID */
+
+.floor-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+.floor-grid input{
+padding:12px;
+border-radius:8px;
+border:none;
+}
+
+/* CALCULATE BUTTON */
+
+.calculate-btn{
+display:block;
+margin:40px auto;
+padding:15px 30px;
+background:#00f2ff;
+border:none;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.calculate-btn:hover{
+box-shadow:0 0 20px #00f2ff;
+}
+
+/* -------------------------
+   RESULT PAGE
+-------------------------- */
+
+.result-container{
+max-width:1000px;
+margin:auto;
+padding:40px;
+}
+
+.result-card {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00f2ff;
+    text-align:center;
+}
+
+/* SUMMARY BOX */
+
+.summary-box{
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+}
+
+/* FLOOR RESULT GRID */
+
+.floor-results{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.floor-card {
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,255,255,0.3);
+}
+
+.floor-card h3{
+color:#00f2ff;
+margin-bottom:15px;
+}
+
+/* FLOOR RESULT GRID */
+
+.floor-result-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+/* TOTAL LOAD */
+
+.total-label{
+font-weight:bold;
+margin-top:10px;
+}
+
+.total-value{
+font-weight:bold;
+color:#00f2ff;
+}
+
+/* -------------------------
+   HISTORY PAGE
+-------------------------- */
+
+.history-container {
+    padding: 40px;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.history-table th {
+    background: #00f2ff;
+    color: black;
+    padding: 15px;
+}
+
+.history-table td {
+    padding: 12px;
+    text-align: center;
+}
+
+.history-table tr:nth-child(even) {
+    background: rgba(255,255,255,0.08);
+}
+
+.history-table tr:hover {
+    background: rgba(0,255,255,0.2);
+}
+
+/* -------------------------
+   MOBILE
+-------------------------- */
+
+@media(max-width:800px){
+
+.floor-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:500px){
+
+.floor-grid{
+grid-template-columns:1fr;
+}
+
+}

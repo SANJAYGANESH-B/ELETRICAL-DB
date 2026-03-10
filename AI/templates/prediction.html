@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>DB Calculation Result</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="result-container">
+
+<div class="result-card">
+
+<h2>⚡ Distribution Board Result ⚡</h2>
+
+<div class="summary-box">
+
+<h3>Total Building Load</h3>
+<p>{{ total_load }} Watts</p>
+
+<h3>Recommendation</h3>
+<p>{{ result }}</p>
+
+</div>
+
+</div>
+
+
+<!-- FLOOR RESULTS -->
+
+<div class="floor-results">
+
+{% for f in floors %}
+
+<div class="floor-card">
+
+<h3>Floor {{ f.floor }}</h3>
+
+<div class="floor-result-grid">
+
+<div>💡 Light Load</div>
+<div>{{ f.light_load }} W</div>
+
+<div>🌀 Fan Load</div>
+<div>{{ f.fan_load }} W</div>
+
+<div>❄ AC Load</div>
+<div>{{ f.ac_load }} W</div>
+
+<div>🔌 5A Plug Load</div>
+<div>{{ f.plug5_load }} W</div>
+
+<div>⚡ 15A Plug Load</div>
+<div>{{ f.plug15_load }} W</div>
+
+<div class="total-label">Total Floor Load</div>
+<div class="total-value">{{ f.total }} W</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+</body>
+</html>
